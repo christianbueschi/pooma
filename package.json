@@ -19,7 +19,7 @@
     "@fontsource/monoton": "^5.2.6",
     "@fontsource/montserrat": "^5.2.7",
     "@supabase/supabase-js": "^2.57.4",
-    "ai": "^5.0.48",
+    "ai": "^5.0.52",
     "chakra-react-select": "^6.1.0",
     "emotion-reset": "^3.0.1",
     "next": "^16.1.0",
